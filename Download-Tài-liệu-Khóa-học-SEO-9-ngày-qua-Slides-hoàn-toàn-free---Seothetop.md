@@ -4,7 +4,7 @@ Download Khóa học SEO 9 ngày qua Slides hoàn toàn free!
 BẠN và nên đọc theo thứ tự sau:
 Slide: [Overview of SEO - Tổng quan về SEO](https://bit.ly/2KgRdHr)
 
-Slide: [SEO Process - !uy trình SEO 6 bước](https://bit.ly/3bhcNaU)
+Slide: [SEO Process - Quy trình SEO 6 bước](https://bit.ly/3bhcNaU)
 
 Slide: Keyword Research - Phân tích từ khóa
 
